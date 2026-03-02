@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-sand: #FBF9F4;
+  --color-forest: #163020;
+  --color-teal: #0A192F;
+  --color-orange-accent: #D4AF37;
+  --color-charcoal: #1A1A1A;
+}
+
+@layer base {
+  body {
+    @apply bg-sand text-charcoal font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.glass {
+  @apply bg-white/10 backdrop-blur-md border border-white/20;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-teal to-forest;
+}
